@@ -1,0 +1,19 @@
+{
+  "title": "Walking is illegal",
+  "seconds": 15,
+  "hero": "dad",
+  "voice": "am_michael",
+  "captions": "white",
+  "shots": [
+    {"say": "In this town, walking is illegal.", "set": "town", "cam": "wide", "who": "crowd", "move": "jump", "face": "laugh"},
+    {"say": "You have to jump.", "set": "street", "cam": "low", "who": "crowd", "move": "jump", "sign": "JUMP ONLY"},
+    {"say": "To school.", "set": "school", "who": "teacher", "move": "jump", "prop": "book"},
+    {"say": "To the shop.", "set": "shop", "who": "grandma", "move": "jump", "face": "laugh", "prop": "egg"},
+    {"say": "Then there's me.", "set": "sidewalk", "cam": "close", "who": "hero", "move": "slump", "face": "sad"},
+    {"say": "I have a bad knee.", "set": "sidewalk", "who": "hero", "move": "clumsy", "face": "sad", "prop": "cup"},
+    {"say": "One morning, I took one step.", "set": "street", "who": "hero", "move": "walk", "face": "shock", "prop": "cup"},
+    {"say": "The whole street froze.", "set": "street", "cam": "wide", "who": "hero", "move": "scared", "face": "shock", "with": "crowd", "withMove": "point", "withFace": "shock", "prop": "cup", "hit": true},
+    {"say": "Grandma whispered, do it again.", "set": "lawn", "time": "sunset", "cam": "close", "who": "grandma", "move": "point", "face": "smirk"},
+    {"say": "Now half the town walks at night.", "set": "street", "time": "night", "cam": "wide", "who": "crowd", "move": "walk", "face": "smirk"}
+  ]
+}

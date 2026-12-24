@@ -1,0 +1,27 @@
+{
+  "title": "You may own one thing",
+  "seconds": 30,
+  "hero": "girl",
+  "voice": "af_bella",
+  "captions": "yellow",
+  "shots": [
+    {"say": "In this town, everybody can only own one thing.", "set": "town", "cam": "wide", "who": "crowd", "move": "show", "prop": "gift"},
+    {"say": "Just one.", "set": "plaza", "who": "mayor", "move": "point", "face": "smirk", "sign": "ONE THING ONLY"},
+    {"say": "Forever.", "set": "plaza", "cam": "low", "who": "mayor", "move": "fists", "face": "fierce", "prop": "crown"},
+    {"say": "The teacher picked a book.", "set": "school", "who": "teacher", "move": "hold", "prop": "book"},
+    {"say": "The mailman picked a guitar, and never delivered a letter again.", "set": "sidewalk", "who": "mailman", "move": "groove", "face": "laugh", "prop": "guitar"},
+    {"say": "My neighbor picked a cheese.", "set": "lawn", "who": "grandma", "move": "hold", "prop": "cheese"},
+    {"say": "He regrets it.", "set": "lawn", "time": "sunset", "cam": "close", "who": "grandma", "move": "cry", "face": "sad", "prop": "cheese"},
+    {"say": "On my tenth birthday, it was my turn.", "set": "stage", "who": "hero", "move": "look", "face": "shock", "with": "mayor", "withMove": "show", "withFace": "happy", "fx": "confetti"},
+    {"say": "The whole town came to watch.", "set": "stage", "cam": "wide", "who": "crowd", "move": "clap", "face": "laugh", "prop": "balloon"},
+    {"say": "Phones.", "set": "shop", "who": "crowd", "move": "show", "prop": "phone"},
+    {"say": "Trophies.", "set": "shop", "cam": "low", "who": "crowd", "move": "show", "prop": "trophy"},
+    {"say": "Bags of money.", "set": "shop", "who": "crowd", "move": "show", "face": "laugh", "prop": "money"},
+    {"say": "And I picked a key.", "set": "stage", "time": "night", "cam": "close", "who": "hero", "move": "hold", "face": "smirk", "prop": "key"},
+    {"say": "Everybody laughed.", "set": "plaza", "time": "night", "cam": "wide", "who": "hero", "move": "slump", "face": "sad", "with": "crowd", "withMove": "laugh", "withFace": "laugh", "prop": "key"},
+    {"say": "They asked, what does it open?", "set": "street", "time": "night", "who": "officer", "move": "point", "face": "smirk"},
+    {"say": "I said, the mayor's house.", "set": "street", "time": "night", "cam": "close", "who": "hero", "move": "hold", "face": "smirk", "prop": "key", "hit": true},
+    {"say": "Because it turns out, he owns everything.", "set": "driveway", "time": "night", "who": "mayor", "move": "scared", "face": "shock", "prop": "money", "giant": true},
+    {"say": "So now everybody gets two things.", "set": "plaza", "time": "sunset", "cam": "orbit", "who": "hero", "move": "show", "face": "laugh", "with": "crowd", "withMove": "hands", "withFace": "laugh", "prop": "star", "fx": "confetti"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "in-this-town-video-maker",
+  "owner": { "name": "TryH3", "url": "https://tryh3.com" },
+  "plugins": [
+    {
+      "name": "in-this-town-video",
+      "source": "./",
+      "description": "Make narrated 3D \"In this town\" story shorts from one idea, free on your own computer."
+    }
+  ]
+}

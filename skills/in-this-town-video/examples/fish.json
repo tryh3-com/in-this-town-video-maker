@@ -1,0 +1,25 @@
+{
+  "title": "Everybody carries a fish",
+  "seconds": 30,
+  "hero": "boy",
+  "voice": "af_heart",
+  "captions": "yellow",
+  "shots": [
+    {"say": "In this town, everybody carries a fish.", "set": "town", "cam": "wide", "who": "crowd", "move": "walk", "prop": "fish"},
+    {"say": "Every day.", "set": "street", "cam": "wide", "who": "crowd", "move": "hold", "prop": "fish"},
+    {"say": "No exceptions.", "set": "street", "who": "officer", "move": "point", "face": "fierce", "sign": "NO FISH NO ENTRY"},
+    {"say": "The mayor carries a fish.", "set": "stage", "cam": "low", "who": "mayor", "move": "show", "with": "crowd", "withMove": "clap", "withFace": "laugh", "prop": "fish", "fx": "confetti"},
+    {"say": "My teacher grades with a fish.", "set": "school", "who": "teacher", "move": "work", "face": "fierce", "with": "hero", "withMove": "idle", "withFace": "shock", "prop": "fish"},
+    {"say": "At the shop, you even pay with a fish.", "set": "shop", "who": "mailman", "move": "show", "prop": "fish"},
+    {"say": "Even grandma sleeps with one.", "set": "room", "time": "night", "cam": "high", "who": "grandma", "move": "sleep", "prop": "fish"},
+    {"say": "Then there's me.", "set": "sidewalk", "time": "sunset", "cam": "close", "who": "hero", "move": "slump", "face": "sad"},
+    {"say": "I brought a banana.", "set": "shop", "who": "hero", "move": "hold", "face": "smirk", "prop": "banana"},
+    {"say": "The officer checked my hands twice.", "set": "street", "time": "sunset", "cam": "close", "who": "officer", "move": "scared", "face": "shock"},
+    {"say": "The whole town stopped talking.", "set": "plaza", "time": "night", "cam": "wide", "who": "hero", "move": "scared", "face": "shock", "with": "crowd", "withMove": "point", "withFace": "shock", "prop": "banana", "hit": true},
+    {"say": "So I ran.", "set": "street", "time": "rain", "cam": "low", "who": "hero", "move": "run", "face": "shock", "prop": "banana"},
+    {"say": "The mayor chased me with the biggest fish in town.", "set": "street", "time": "rain", "cam": "low", "who": "mayor", "move": "run", "face": "fierce", "prop": "fish"},
+    {"say": "Then he took one bite of my banana.", "set": "stage", "time": "sunset", "cam": "close", "who": "mayor", "move": "eat", "face": "shock", "prop": "banana"},
+    {"say": "He looked at his fish. He looked at me.", "set": "stage", "time": "sunset", "who": "mayor", "move": "look", "face": "sad", "prop": "fish"},
+    {"say": "Tomorrow, everybody carries a banana.", "set": "plaza", "time": "sunset", "cam": "orbit", "who": "hero", "move": "jump", "face": "laugh", "with": "crowd", "withMove": "hands", "withFace": "laugh", "prop": "banana", "giant": true, "fx": "confetti"}
+  ]
+}

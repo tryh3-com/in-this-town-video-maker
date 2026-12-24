@@ -1,0 +1,27 @@
+{
+  "title": "Nobody may talk loudly",
+  "seconds": 30,
+  "hero": "girl",
+  "voice": "af_heart",
+  "captions": "yellow",
+  "shots": [
+    {"say": "In this town, nobody is allowed to talk loudly.", "set": "town", "cam": "wide", "who": "crowd", "move": "sneak"},
+    {"say": "Not at home.", "set": "room", "who": "grandma", "move": "wave", "face": "smirk", "prop": "cup"},
+    {"say": "Not at school.", "set": "school", "who": "teacher", "move": "point", "face": "fierce", "prop": "book", "sign": "QUIET PLEASE"},
+    {"say": "Not even at birthday parties.", "set": "plaza", "time": "night", "cam": "wide", "who": "crowd", "move": "clap", "face": "smirk", "prop": "balloon", "fx": "confetti"},
+    {"say": "The mayor whispers every speech.", "set": "stage", "cam": "low", "who": "mayor", "move": "show", "with": "crowd", "withMove": "idle", "withFace": "happy"},
+    {"say": "The mailman delivers packages on his tiptoes.", "set": "sidewalk", "who": "mailman", "move": "sneak", "face": "smirk", "prop": "box"},
+    {"say": "And the officer writes tickets for sneezing.", "set": "street", "who": "officer", "move": "work", "face": "fierce", "prop": "phone"},
+    {"say": "Everybody was perfect at it.", "set": "street", "time": "sunset", "cam": "wide", "who": "crowd", "move": "sneak", "face": "smirk"},
+    {"say": "Except me.", "set": "sidewalk", "time": "sunset", "cam": "close", "who": "hero", "move": "slump", "face": "sad"},
+    {"say": "Because I have the loudest laugh in the world.", "set": "room", "who": "hero", "move": "laugh", "face": "laugh"},
+    {"say": "So for eleven years, I never laughed.", "set": "room", "time": "night", "cam": "close", "who": "hero", "move": "sit", "face": "sad", "prop": "pillow"},
+    {"say": "Then the mayor stepped on a duck.", "set": "stage", "who": "mayor", "move": "fall", "face": "shock", "prop": "duck"},
+    {"say": "And I laughed.", "set": "plaza", "cam": "low", "who": "hero", "move": "laugh", "face": "laugh", "with": "crowd", "withMove": "scared", "withFace": "shock", "hit": true},
+    {"say": "Every window in town cracked.", "set": "town", "time": "night", "cam": "wide", "who": "crowd", "move": "scared", "face": "shock"},
+    {"say": "The officer came running.", "set": "street", "time": "night", "cam": "low", "who": "officer", "move": "run", "face": "fierce"},
+    {"say": "But then grandma giggled.", "set": "lawn", "time": "night", "cam": "close", "who": "grandma", "move": "laugh", "face": "laugh"},
+    {"say": "And then the whole town was laughing.", "set": "plaza", "time": "night", "cam": "orbit", "who": "hero", "move": "jump", "face": "laugh", "with": "crowd", "withMove": "laugh", "withFace": "laugh", "fx": "confetti"},
+    {"say": "Now there is only one rule left.", "set": "stage", "time": "sunset", "who": "mayor", "move": "point", "sign": "LAUGH LOUDER"}
+  ]
+}

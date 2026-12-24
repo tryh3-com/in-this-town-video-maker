@@ -1,0 +1,27 @@
+{
+  "title": "All asleep at noon",
+  "seconds": 30,
+  "hero": "robot",
+  "voice": "am_puck",
+  "captions": "yellow",
+  "shots": [
+    {"say": "In this town, everyone falls asleep at noon.", "set": "town", "cam": "wide", "who": "crowd", "move": "wave", "prop": "clock"},
+    {"say": "The bell rings once.", "set": "plaza", "who": "mayor", "move": "point", "face": "smirk", "prop": "clock", "giant": true},
+    {"say": "And everybody drops.", "set": "street", "cam": "wide", "who": "crowd", "move": "sleep", "prop": "pillow"},
+    {"say": "The teacher, in the middle of a word.", "set": "school", "cam": "high", "who": "teacher", "move": "sleep", "prop": "book"},
+    {"say": "The shopkeeper, next to the pizza.", "set": "shop", "cam": "high", "who": "mailman", "move": "sleep", "prop": "pizza"},
+    {"say": "Even the mayor, during his own speech.", "set": "stage", "cam": "high", "who": "mayor", "move": "sleep"},
+    {"say": "For one hour, nothing moves.", "set": "street", "cam": "low", "who": "crowd", "move": "sleep"},
+    {"say": "Except me.", "set": "street", "cam": "close", "who": "hero", "move": "look", "face": "smirk"},
+    {"say": "Because robots do not sleep.", "set": "sidewalk", "who": "hero", "move": "idle", "prop": "bulb"},
+    {"say": "So every day, I walked around alone.", "set": "street", "time": "sunset", "cam": "wide", "who": "hero", "move": "walk", "face": "sad"},
+    {"say": "I watered their plants.", "set": "lawn", "who": "hero", "move": "work", "prop": "plant"},
+    {"say": "I fed their cats.", "set": "driveway", "who": "hero", "move": "hold", "prop": "cat"},
+    {"say": "I fixed every clock in town.", "set": "room", "who": "hero", "move": "work", "face": "smirk", "prop": "clock"},
+    {"say": "Nobody ever knew.", "set": "plaza", "time": "sunset", "cam": "close", "who": "hero", "move": "slump", "face": "sad"},
+    {"say": "Then one day, I ran out of battery.", "set": "street", "time": "rain", "cam": "high", "who": "hero", "move": "fall", "face": "shock", "hit": true},
+    {"say": "And at noon, nobody fell asleep.", "set": "street", "who": "crowd", "move": "scared", "face": "shock", "prop": "clock"},
+    {"say": "They stayed awake all day, fixing me.", "set": "room", "time": "night", "who": "hero", "move": "look", "with": "grandma", "withMove": "work", "withFace": "happy", "prop": "heart"},
+    {"say": "Now at noon, somebody always stays up with me.", "set": "plaza", "time": "sunset", "cam": "orbit", "who": "hero", "move": "wave", "face": "laugh", "with": "crowd", "withMove": "wave", "withFace": "laugh", "prop": "star", "giant": true, "fx": "confetti"}
+  ]
+}

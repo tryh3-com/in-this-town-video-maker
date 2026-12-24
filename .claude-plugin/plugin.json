@@ -1,0 +1,10 @@
+{
+  "name": "in-this-town-video",
+  "version": "0.1.0",
+  "description": "Make narrated 3D \"In this town\" story shorts from one idea, free on your own computer.",
+  "author": { "name": "TryH3", "url": "https://tryh3.com" },
+  "homepage": "https://github.com/tryh3-com/in-this-town-video-maker",
+  "repository": "https://github.com/tryh3-com/in-this-town-video-maker",
+  "license": "MIT",
+  "keywords": ["in-this-town", "story-video", "shorts", "tiktok", "threejs", "kokoro", "text-to-video"]
+}
