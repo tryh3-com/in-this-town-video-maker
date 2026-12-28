@@ -1,6 +1,6 @@
 ---
 name: in-this-town-video
-description: Make a narrated vertical 3D cartoon that opens with "In this town, ..." (the blocky-town "huss huss huss" story shorts) from one idea, rendered free on the user's own computer. Use when the user asks for an In This Town video, a huss huss huss video, a town-rule story, or a blocky 3D story short for TikTok, Reels or Shorts. You write the story file; the included engine does the voice, 3D scenes, captions, music and MP4.
+description: Make a narrated vertical 3D cartoon that opens with "In this town, ..." (the blocky-town story shorts) from one idea, rendered free on the user's own computer. Use when the user asks for an In This Town video, a huss huss huss video, a town-rule story, or a blocky 3D story short for TikTok, Reels or Shorts. You write the story file; the included engine does the voice, 3D scenes, captions, music and MP4.
 ---
 
 # In This Town video
@@ -54,7 +54,7 @@ A shot is the exact words spoken while it is on screen, plus the picture. The `s
 1. Shot 1: "In this town, <the rule>."
 2. Two or three townspeople living by it, each more absurd than the last.
 3. "Except me." and why the hero cannot follow the rule.
-4. The hero breaks it in public. Everything stops: `"hit": true` on exactly this shot. The music cuts and the narrator pants "huss, huss, huss".
+4. The hero breaks it in public. Everything stops: `"hit": true` on exactly this shot. The music cuts.
 5. A turn nobody expects that changes the rule or the town.
 6. A short last line that turns the first one around.
 

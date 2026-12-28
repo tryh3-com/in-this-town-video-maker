@@ -12,9 +12,9 @@ Made by [tryh3.com](https://tryh3.com). Nothing to install: [use it online](http
   <img src="media/everyone-sleeps-at-noon.gif" width="230" alt="In this town, everyone falls asleep at noon, told by a robot">
 </p>
 <p align="center"><sub>Made with this engine. The previews are silent; watch the full films with sound:
-<a href="https://cdn.tryh3.com/examples/in-this-town-video-maker/fish-dbd0059d656844ed.mp4">fish</a> ·
-<a href="https://cdn.tryh3.com/examples/in-this-town-video-maker/whisper-c2b4f85730b8e233.mp4">whisper</a> ·
-<a href="https://cdn.tryh3.com/examples/in-this-town-video-maker/sleep-3144aee0aae1fa18.mp4">noon</a></sub></p>
+<a href="https://cdn.tryh3.com/examples/in-this-town-video-maker/fish-1779681fbdf48e25.mp4">fish</a> ·
+<a href="https://cdn.tryh3.com/examples/in-this-town-video-maker/whisper-b2a53d1b09179abb.mp4">whisper</a> ·
+<a href="https://cdn.tryh3.com/examples/in-this-town-video-maker/sleep-de2ff64ce16de463.mp4">noon</a></sub></p>
 
 Type a town rule in Claude Code, Codex, Cursor or another coding agent. The agent writes the story, and this engine
 narrates it, films it in a small 3D town and saves a 1080x1920 MP4 for TikTok, Reels or Shorts.

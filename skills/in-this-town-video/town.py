@@ -189,7 +189,7 @@ def setup():
     env = environment()
     if 'CHROMIUM_PATH' not in env:
         step('Headless browser', ['node', HOME / 'node_modules/playwright-core/cli.js', 'install', 'chromium-headless-shell'], env=env)
-    step('Voices', [VENV_PYTHON, '-c', 'import studio\nfor v in studio.VOCAB["voices"]: studio.speak("Huss! In this town.", v, 1.0)'], cwd=HERE, env=env)
+    step('Voices', [VENV_PYTHON, '-c', 'import studio\nfor v in studio.VOCAB["voices"]: studio.speak("In this town.", v, 1.0)'], cwd=HERE, env=env)
     ready.write_text(stamp())
     print('Ready. Try: python3 town.py make examples/jump.json')
 

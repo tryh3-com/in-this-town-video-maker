@@ -11,9 +11,7 @@ import numpy as np
 HERE = Path(__file__).parent
 VOCAB = json.loads((HERE / 'vocab.json').read_text())
 RATE = 24000
-# The chant is three beats and ends at 1.02 s, so the narrator starts after it.
-CHANT = 1.02
-LEAD, TAIL = CHANT + 0.03, 0.9
+LEAD, TAIL = 0.25, 0.9
 BASE_SPEED = 1.0
 # Kokoro swallows the first word it says. These openers take that loss and are cut off again.
 OPENERS = ('Listen to this.', 'Here is a story.')
@@ -159,33 +157,25 @@ def narrate(shots, voice, seconds):
         if batches[-1] and sum(map(len, batches[-1])) + len(text) > 300:
             batches.append([])
         batches[-1].append(text)
-    # The chant returns once, when the music stops. The narrator waits for it.
-    hit = next((n for n, group in enumerate(groups) if n and shots[group[0]]['hit']), None)
 
     def perform(speed):
         return [take for batch in batches for take in read_batch(batch, voice, speed)]
 
-    room = seconds - LEAD - TAIL - (CHANT if hit else 0)
+    room = seconds - LEAD - TAIL
     length = lambda takes: sum(len(audio) for audio, _, _ in takes) / RATE
     takes = perform(BASE_SPEED)
     speed = float(np.clip(BASE_SPEED * length(takes) / room, 0.95, 1.38))
     if abs(speed - BASE_SPEED) > 0.03:
         takes = perform(speed)
     # Pauses take up what the voice leaves over, and only fall where the voice is silent.
-    pauses = [silent and n + 1 != hit for n, (_, _, silent) in enumerate(takes[:-1])]
+    pauses = [silent for _, _, silent in takes[:-1]]
     gap = float(np.clip((room - length(takes)) / max(1, sum(pauses)), 0.0, 0.45))
-    clock, pieces, words, cuts, chants = LEAD, [np.zeros(int(LEAD * RATE), np.float32)], [], [], [0.0]
+    clock, pieces, words, cuts = LEAD, [np.zeros(int(LEAD * RATE), np.float32)], [], []
     for number, (group, (audio, spoken_words, _)) in enumerate(zip(groups, takes)):
-        if number == hit:
-            cuts.append((clock, group[0]))
-            chants.append(clock)
-            pieces.append(np.zeros(int(CHANT * RATE), np.float32))
-            clock += CHANT
         # Shots cut on the first spoken letter of their own phrase.
         starts, total = [], 0
         for index in group:
-            if number != hit or index != group[0]:
-                starts.append((total, index))
+            starts.append((total, index))
             total += letters(shots[index]['say'])
         seen = 0
         for word in spoken_words:
@@ -207,7 +197,7 @@ def narrate(shots, voice, seconds):
         t = max(t, timeline_cuts[-1]['t'] + 0.2 if timeline_cuts else 0)
         timeline_cuts.append({**{k: v for k, v in shots[index].items() if k != 'say'}, 't': round(t, 3)})
     timeline_cuts[0]['t'] = 0
-    return voice_track, {'duration': duration, 'words': words, 'cuts': timeline_cuts, 'chants': chants}
+    return voice_track, {'duration': duration, 'words': words, 'cuts': timeline_cuts}
 
 
 def score(timeline):
@@ -268,19 +258,6 @@ def score(timeline):
     return level(music), level(effects) if effects.any() else effects
 
 
-def chant(times, total):
-    """The breathy three-beat chant, spoken by our own narrators at three pitches."""
-    takes = [speak('Huss!', name, speed)[0] for name, speed in (('am_michael', 1.0), ('am_puck', 1.1), ('af_bella', 1.05))]
-    track = np.zeros(total)
-    for start in times:
-        for beat in range(3):
-            for take in takes:
-                i = int((start + beat * 0.3) * RATE)
-                part = take[:int(0.42 * RATE)][:max(0, total - i)]
-                track[i:i + len(part)] += part * 0.5
-    return track
-
-
 def save_wav(path, samples):
     with wave.open(str(path), 'wb') as out:
         out.setnchannels(1)
@@ -331,11 +308,10 @@ def produce(job, folder, parts=6, size=(1080, 1920), timeout=3600):
         save_wav(folder / 'voice.wav', voice)
         save_wav(folder / 'music.wav', music)
         save_wav(folder / 'effects.wav', effects)
-        save_wav(folder / 'chant.wav', chant(timeline['chants'], len(music)))
-        run(['ffmpeg', '-y', '-loglevel', 'error', *sum((['-i', str(folder / f'{n}.wav')] for n in ('voice', 'music', 'effects', 'chant')), []),
+        run(['ffmpeg', '-y', '-loglevel', 'error', *sum((['-i', str(folder / f'{n}.wav')] for n in ('voice', 'music', 'effects')), []),
              '-filter_complex',
              '[0:a]asplit=2[v][k];[1:a]volume=0.3[m];[m][k]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=300[d];'
-             '[2:a]volume=0.5[e];[3:a]volume=0.55[h];[v][d][e][h]amix=inputs=4:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]',
+             '[2:a]volume=0.5[e];[v][d][e]amix=inputs=3:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]',
              '-map', '[a]', '-ac', '2', '-c:a', 'aac', '-b:a', '160k', str(folder / 'mix.m4a')], 60)
         logs = [process.communicate(timeout=timeout)[0] for process in renders]
     finally:
